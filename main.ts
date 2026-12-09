@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const text =
-  "Sorry I'm late—I helped someone look for their phone, and they were using its flashlight.";
+  "Sorry I'm late—I hit snooze so many times my alarm clock filed a missing-person report.";
 const characterCount = [...text].length;
 
 if (/[\r\n\u2028\u2029]/u.test(text) || characterCount < 1 || characterCount > 140) {
